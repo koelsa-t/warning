@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>보안 경고 - 해킹메일 모의훈련</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Malgun Gothic', '맑은 고딕', sans-serif;
+        }
+        body {
+            background-color: #f4f6f9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .card {
+            background: #ffffff;
+            width: 100%;
+            max-width: 580px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+            border-top: 6px solid #e74c3c;
+        }
+        .card-header {
+            padding: 30px 25px 10px;
+            text-align: center;
+        }
+        .icon-box {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+        .card-title {
+            color: #c0392b;
+            font-size: 22px;
+            font-weight: bold;
+        }
+        .card-body {
+            padding: 20px 30px 30px;
+            color: #333333;
+            line-height: 1.6;
+        }
+        .intro-text {
+            font-size: 15px;
+            text-align: center;
+            margin-bottom: 25px;
+            color: #555;
+        }
+        .highlight-box {
+            background-color: #fdf2f2;
+            border-left: 4px solid #e74c3c;
+            padding: 15px;
+            border-radius: 4px;
+            margin-bottom: 25px;
+            font-size: 14px;
+        }
+        .highlight-box strong {
+            color: #c0392b;
+        }
+        .rules-list {
+            background-color: #f8f9fa;
+            border: 1px solid #e9ecef;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 25px;
+        }
+        .rules-list h4 {
+            font-size: 15px;
+            color: #2c3e50;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+        }
+        .rules-list ul {
+            list-style: none;
+        }
+        .rules-list > ul > li {
+            font-size: 13.5px;
+            color: #495057;
+            margin-bottom: 10px;
+            padding-left: 18px;
+            position: relative;
+        }
+        .rules-list > ul > li::before {
+            content: "•";
+            color: #e74c3c;
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+        /* 신고 방법 하위 리스트 전용 스타일 */
+        .sub-report-list {
+            margin-top: 6px;
+            margin-left: 5px;
+            padding-left: 12px;
+            border-left: 2px solid #dde1e5;
+            background-color: #ffffff;
+            padding: 10px 12px;
+            border-radius: 4px;
+        }
+        .sub-report-list li {
+            font-size: 12.5px;
+            color: #555555;
+            margin-bottom: 6px;
+            line-height: 1.5;
+        }
+        .sub-report-list li:last-child {
+            margin-bottom: 0;
+        }
+        .badge {
+            display: inline-block;
+            background-color: #e2e8f0;
+            color: #334155;
+            font-size: 11px;
+            font-weight: bold;
+            padding: 1px 5px;
+            border-radius: 3px;
+            margin-right: 4px;
+        }
+        /* 최종 확인 메시지 스타일 (파란색 포인트) */
+        .confirm-msg {
+            margin-top: 8px;
+            padding-top: 6px;
+            border-top: 1px dashed #e2e8f0;
+            color: #2980b9;
+            font-weight: bold;
+            font-size: 12.5px;
+        }
+        .card-footer {
+            text-align: center;
+        }
+        .btn-close {
+            background-color: #34495e;
+            color: #ffffff;
+            border: none;
+            padding: 12px 30px;
+            font-size: 14px;
+            font-weight: bold;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .btn-close:hover {
+            background-color: #2c3e50;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="card-header">
+            <div class="icon-box">⚠️</div>
+            <h2 class="card-title">경고: 위험한 링크를 클릭하셨습니다</h2>
+        </div>
+        
+        <div class="card-body">
+            <p class="intro-text">
+                ※ 본 메일은 한국승강기안전공단 전 직원에게 발송된 <br> <strong>'모의 훈련용 해킹메일'</strong> 입니다.
+            </p>
+
+            <div class="highlight-box">
+                <strong>확인되지 않은 링크 및 첨부파일은 각별히 주의</strong>하여 주시기 바라며,<br>
+                반드시 <strong>신뢰할 수 있는 사람이 보낸 메일인지 확인</strong> 후 열람하여 주시기 바랍니다.
+            </div>
+
+            <div class="rules-list">
+                <h4>🛡️ 해킹메일 예방 수칙</h4>
+                <ul>
+                    <li><strong>발신자 재확인:</strong> 출처가 불분명한 메일 열람 자제</li>
+                    <li><strong>출처 불분명 파일 실행 금지:</strong> 의심스러운 첨부파일 및 URL 실행 금지</li>
+                    <li>
+                        <strong>즉시 신고:</strong> 피싱/의심 메일 수신 시 아래 경로를 통해 신고
+                        <ul class="sub-report-list">
+                            <li><span class="badge">웹</span> 시스템 상단 <strong>[스팸등록]</strong> 버튼 클릭 ➔ <strong>[악성메일 신고]</strong> 체크 후 확인</li>
+                            <li><span class="badge">모바일</span> 우측 하단 <strong>[더보기]</strong> 클릭 ➔ <strong>[악성메일 신고]</strong> 선택</li>
+                            <li style="margin-top: 8px; padding-top: 6px; border-top: 1px dashed #e2e8f0; color: #0056b3 !important; font-weight: bold; font-size: 12.5px;">
+    📩 "악성 메일 신고 접수 완료" 메일이 수신되면 신고 완료!
+</li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="card-footer">
+                <button class="btn-close" onclick="window.close();"> 확인 </button>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
