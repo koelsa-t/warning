@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>보안 경고 - 해킹메일 모의훈련</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Malgun Gothic', '맑은 고딕', sans-serif;
+        }
+        body {
+            background-color: #f4f6f9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .card {
+            background: #ffffff;
+            width: 100%;
+            max-width: 550px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+            border-top: 6px solid #e74c3c;
+        }
+        .card-header {
+            padding: 30px 25px 10px;
+            text-align: center;
+        }
+        .icon-box {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+        .card-title {
+            color: #c0392b;
+            font-size: 22px;
+            font-weight: bold;
+        }
+        .card-body {
+            padding: 20px 30px 30px;
+            color: #333333;
+            line-height: 1.6;
+        }
+        .intro-text {
+            font-size: 15px;
+            text-align: center;
+            margin-bottom: 25px;
+            color: #555;
+        }
+        .highlight-box {
+            background-color: #fdf2f2;
+            border-left: 4px solid #e74c3c;
+            padding: 15px;
+            border-radius: 4px;
+            margin-bottom: 25px;
+            font-size: 14px;
+        }
+        .highlight-box strong {
+            color: #c0392b;
+        }
+        .rules-list {
+            background-color: #f8f9fa;
+            border: 1px solid #e9ecef;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 25px;
+        }
+        .rules-list h4 {
+            font-size: 15px;
+            color: #2c3e50;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+        }
+        .rules-list ul {
+            list-style: none;
+        }
+        .rules-list li {
+            font-size: 13.5px;
+            color: #495057;
+            margin-bottom: 8px;
+            padding-left: 18px;
+            position: relative;
+        }
+        .rules-list li::before {
+            content: "•";
+            color: #e74c3c;
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+        .rules-list li:last-child {
+            margin-bottom: 0;
+        }
+        .card-footer {
+            text-align: center;
+        }
+        .btn-close {
+            background-color: #34495e;
+            color: #ffffff;
+            border: none;
+            padding: 12px 30px;
+            font-size: 14px;
+            font-weight: bold;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .btn-close:hover {
+            background-color: #2c3e50;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="card-header">
+            <div class="icon-box">⚠️</div>
+            <h2 class="card-title">방금 클릭하신 링크는 [모의 해킹메일]입니다</h2>
+        </div>
+        
+        <div class="card-body">
+            <p class="intro-text">
+                안심하세요! 본 페이지는 임직원 여러분의 사이버 위협 대응 역량을 강화하기 위해 실시한 <strong>'해킹메일 대응 모의훈련'</strong> 안내 창입니다.
+            </p>
+
+            <div class="highlight-box">
+                <strong>확인되지 않은 링크 및 첨부파일은 각별히 주의</strong>하여 주시기 바라며,<br>
+                반드시 <strong>신뢰할 수 있는 사람이 보낸 메일인지 확인</strong>하신 후 열람하여 주시기 바랍니다.
+            </div>
+
+            <div class="rules-list">
+                <h4>🛡️ 해킹메일 예방 수칙</h4>
+                <ul>
+                    <li><strong>발신자 재확인:</strong> 사내 공식 도메인과 다른 미세한 오탈자가 없는지 확인합니다.</li>
+                    <li><strong>출처 불분명 파일 금지:</strong> 의심스러운 첨부파일이나 본문 URL 실행을 자제합니다.</li>
+                    <li><strong>즉시 신고:</strong> 피싱 메일 수신 시 상단 [해킹메일 신고] 버튼을 눌러 제보해 주세요.</li>
+                </ul>
+            </div>
+
+            <div class="card-footer">
+                <button class="btn-close" onclick="window.close();">훈련 안내 확인 (창 닫기)</button>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
